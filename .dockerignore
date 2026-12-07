@@ -1,0 +1,12 @@
+# Installed dependencies
+node_modules/
+# Production build output
+dist/
+# Local environment configuration
+.env
+.env.*
+!.env.example
+# Git
+.git/
+# Logs
+*.log
